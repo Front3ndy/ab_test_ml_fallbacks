@@ -1,0 +1,452 @@
+[
+  {
+    "id": 1,
+    "name": "Alex",
+    "home_city": "Москва",
+    "budget": "высокий",
+    "travel_style": "деловой",
+    "interests": ["бизнес", "рестораны", "комфорт"],
+    "family_mode": false
+  },
+  {
+    "id": 2,
+    "name": "Мария",
+    "home_city": "Санкт-Петербург",
+    "budget": "средний",
+    "travel_style": "культурный",
+    "interests": ["музеи", "архитектура", "история", "еда"],
+    "family_mode": false
+  },
+  {
+    "id": 3,
+    "name": "Сергей",
+    "home_city": "Новосибирск",
+    "budget": "низкий",
+    "travel_style": "отдых",
+    "interests": ["пляж", "горы", "активный отдых"],
+    "family_mode": true
+  },
+  {
+    "id": 4,
+    "name": "Elena",
+    "home_city": "Казань",
+    "budget": "высокий",
+    "travel_style": "отдых",
+    "interests": ["спа", "люкс", "пляж", "рестораны"],
+    "family_mode": false
+  },
+  {
+    "id": 5,
+    "name": "Дмитрий",
+    "home_city": "Москва",
+    "budget": "средний",
+    "travel_style": "деловой",
+    "interests": ["конференции", "нетворкинг", "рестораны"],
+    "family_mode": false
+  },
+  {
+    "id": 6,
+    "name": "Anna",
+    "home_city": "Екатеринбург",
+    "budget": "средний",
+    "travel_style": "культурный",
+    "interests": ["театры", "музеи", "архитектура", "шопинг"],
+    "family_mode": true
+  },
+  {
+    "id": 7,
+    "name": "Олег",
+    "home_city": "Владивосток",
+    "budget": "высокий",
+    "travel_style": "деловой",
+    "interests": ["бизнес", "море", "яхтинг"],
+    "family_mode": false
+  },
+  {
+    "id": 8,
+    "name": "Наталья",
+    "home_city": "Краснодар",
+    "budget": "низкий",
+    "travel_style": "отдых",
+    "interests": ["семейный отдых", "пляж", "аквапарки", "эко"],
+    "family_mode": true
+  },
+  {
+    "id": 9,
+    "name": "Ivan",
+    "home_city": "Москва",
+    "budget": "высокий",
+    "travel_style": "отдых",
+    "interests": ["горные лыжи", "спа", "рестораны", "люкс"],
+    "family_mode": false
+  },
+  {
+    "id": 10,
+    "name": "Татьяна",
+    "home_city": "Нижний Новгород",
+    "budget": "средний",
+    "travel_style": "культурный",
+    "interests": ["история", "кремли", "монастыри", "еда"],
+    "family_mode": true
+  },
+  {
+    "id": 11,
+    "name": "Максим",
+    "home_city": "Ростов-на-Дону",
+    "budget": "низкий",
+    "travel_style": "отдых",
+    "interests": ["рыбалка", "река", "эко"],
+    "family_mode": true
+  },
+  {
+    "id": 12,
+    "name": "Olga",
+    "home_city": "Санкт-Петербург",
+    "budget": "высокий",
+    "travel_style": "деловой",
+    "interests": ["бизнес", "выставки", "рестораны", "искусство"],
+    "family_mode": false
+  },
+  {
+    "id": 13,
+    "name": "Андрей",
+    "home_city": "Иркутск",
+    "budget": "средний",
+    "travel_style": "отдых",
+    "interests": ["байкал", "туры", "экспедиции", "фотография"],
+    "family_mode": false
+  },
+  {
+    "id": 14,
+    "name": "Светлана",
+    "home_city": "Сочи",
+    "budget": "низкий",
+    "travel_style": "отдых",
+    "interests": ["пляж", "спа", "рестораны"],
+    "family_mode": true
+  },
+  {
+    "id": 15,
+    "name": "Pavel",
+    "home_city": "Москва",
+    "budget": "средний",
+    "travel_style": "деловой",
+    "interests": ["стартапы", "бизнес", "технологии"],
+    "family_mode": false
+  },
+  {
+    "id": 16,
+    "name": "Ирина",
+    "home_city": "Калининград",
+    "budget": "средний",
+    "travel_style": "культурный",
+    "interests": ["история", "замки", "европа", "музеи"],
+    "family_mode": true
+  },
+  {
+    "id": 17,
+    "name": "Denis",
+    "home_city": "Новосибирск",
+    "budget": "низкий",
+    "travel_style": "отдых",
+    "interests": ["горы", "кешбэк", "бюджет", "туры"],
+    "family_mode": false
+  },
+  {
+    "id": 18,
+    "name": "Людмила",
+    "home_city": "Москва",
+    "budget": "высокий",
+    "travel_style": "отдых",
+    "interests": ["люкс", "пляж", "спа", "шопинг"],
+    "family_mode": true
+  },
+  {
+    "id": 19,
+    "name": "Артём",
+    "home_city": "Казань",
+    "budget": "средний",
+    "travel_style": "деловой",
+    "interests": ["бизнес", "спорт", "технологии"],
+    "family_mode": false
+  },
+  {
+    "id": 20,
+    "name": "Victoria",
+    "home_city": "Санкт-Петербург",
+    "budget": "высокий",
+    "travel_style": "культурный",
+    "interests": ["балет", "опера", "музеи", "рестораны"],
+    "family_mode": false
+  },
+  {
+    "id": 21,
+    "name": "Николай",
+    "home_city": "Волгоград",
+    "budget": "низкий",
+    "travel_style": "отдых",
+    "interests": ["рыбалка", "охота", "эко", "походы"],
+    "family_mode": true
+  },
+  {
+    "id": 22,
+    "name": "Yulia",
+    "home_city": "Уфа",
+    "budget": "средний",
+    "travel_style": "отдых",
+    "interests": ["горы", "санаторий", "здоровье", "спа"],
+    "family_mode": false
+  },
+  {
+    "id": 23,
+    "name": "Василий",
+    "home_city": "Москва",
+    "budget": "низкий",
+    "travel_style": "отдых",
+    "interests": ["транзит", "автостоп", "бюджет", "турбазы"],
+    "family_mode": false
+  },
+  {
+    "id": 24,
+    "name": "Ksenia",
+    "home_city": "Томск",
+    "budget": "средний",
+    "travel_style": "культурный",
+    "interests": ["деревянное зодчество", "история", "музеи", "еда"],
+    "family_mode": false
+  },
+  {
+    "id": 25,
+    "name": "Роман",
+    "home_city": "Челябинск",
+    "budget": "высокий",
+    "travel_style": "деловой",
+    "interests": ["промышленность", "бизнес", "металлургия"],
+    "family_mode": false
+  },
+  {
+    "id": 26,
+    "name": "Анастасия",
+    "home_city": "Самара",
+    "budget": "средний",
+    "travel_style": "отдых",
+    "interests": ["пляж", "река", "фестивали", "музыка"],
+    "family_mode": true
+  },
+  {
+    "id": 27,
+    "name": "Vladimir",
+    "home_city": "Москва",
+    "budget": "высокий",
+    "travel_style": "деловой",
+    "interests": ["бизнес", "инвестиции", "недвижимость"],
+    "family_mode": false
+  },
+  {
+    "id": 28,
+    "name": "Екатерина",
+    "home_city": "Пермь",
+    "budget": "низкий",
+    "travel_style": "отдых",
+    "interests": ["походы", "горы", "реки", "эко"],
+    "family_mode": true
+  },
+  {
+    "id": 29,
+    "name": "Boris",
+    "home_city": "Санкт-Петербург",
+    "budget": "средний",
+    "travel_style": "культурный",
+    "interests": ["литература", "музеи", "архитектура", "кофе"],
+    "family_mode": false
+  },
+  {
+    "id": 30,
+    "name": "Галина",
+    "home_city": "Тюмень",
+    "budget": "средний",
+    "travel_style": "отдых",
+    "interests": ["санаторий", "здоровье", "спа", "термальные источники"],
+    "family_mode": true
+  },
+  {
+    "id": 31,
+    "name": "Anton",
+    "home_city": "Москва",
+    "budget": "высокий",
+    "travel_style": "деловой",
+    "interests": ["финансы", "нефтегаз", "переговоры"],
+    "family_mode": false
+  },
+  {
+    "id": 32,
+    "name": "Валентина",
+    "home_city": "Воронеж",
+    "budget": "низкий",
+    "travel_style": "культурный",
+    "interests": ["музеи", "театры", "парки"],
+    "family_mode": true
+  },
+  {
+    "id": 33,
+    "name": "Leonid",
+    "home_city": "Хабаровск",
+    "budget": "средний",
+    "travel_style": "деловой",
+    "interests": ["логистика", "транспорт", "бизнес"],
+    "family_mode": false
+  },
+  {
+    "id": 34,
+    "name": "Алёна",
+    "home_city": "Краснодар",
+    "budget": "высокий",
+    "travel_style": "отдых",
+    "interests": ["вино", "гастрономия", "юг", "спа"],
+    "family_mode": false
+  },
+  {
+    "id": 35,
+    "name": "Георгий",
+    "home_city": "Пятигорск",
+    "budget": "низкий",
+    "travel_style": "отдых",
+    "interests": ["санаторий", "здоровье", "парк", "туры"],
+    "family_mode": true
+  },
+  {
+    "id": 36,
+    "name": "Nadezhda",
+    "home_city": "Саратов",
+    "budget": "средний",
+    "travel_style": "культурный",
+    "interests": ["музеи", "история", "река", "фотография"],
+    "family_mode": false
+  },
+  {
+    "id": 37,
+    "name": "Игорь",
+    "home_city": "Москва",
+    "budget": "высокий",
+    "travel_style": "отдых",
+    "interests": ["яхтинг", "море", "люкс", "рестораны"],
+    "family_mode": false
+  },
+  {
+    "id": 38,
+    "name": "Лариса",
+    "home_city": "Ярославль",
+    "budget": "низкий",
+    "travel_style": "культурный",
+    "interests": ["монастыри", "история", "иконопись", "золотое кольцо"],
+    "family_mode": true
+  },
+  {
+    "id": 39,
+    "name": "Fyodor",
+    "home_city": "Архангельск",
+    "budget": "средний",
+    "travel_style": "отдых",
+    "interests": ["север", "экспедиции", "белые ночи", "фотография"],
+    "family_mode": false
+  },
+  {
+    "id": 40,
+    "name": "Евгения",
+    "home_city": "Ижевск",
+    "budget": "низкий",
+    "travel_style": "отдых",
+    "interests": ["походы", "удмуртия", "эко", "семейный"],
+    "family_mode": true
+  },
+  {
+    "id": 41,
+    "name": "Аркадий",
+    "home_city": "Москва",
+    "budget": "средний",
+    "travel_style": "деловой",
+    "interests": ["консалтинг", "бизнес", "аналитика"],
+    "family_mode": false
+  },
+  {
+    "id": 42,
+    "name": "Maria",
+    "home_city": "Владивосток",
+    "budget": "высокий",
+    "travel_style": "отдых",
+    "interests": ["море", "дайвинг", "азия", "гастрономия"],
+    "family_mode": false
+  },
+  {
+    "id": 43,
+    "name": "Пётр",
+    "home_city": "Смоленск",
+    "budget": "низкий",
+    "travel_style": "культурный",
+    "interests": ["военная история", "крепости", "музеи"],
+    "family_mode": true
+  },
+  {
+    "id": 44,
+    "name": "Sofia",
+    "home_city": "Москва",
+    "budget": "высокий",
+    "travel_style": "отдых",
+    "interests": ["шопинг", "спа", "рестораны", "люкс"],
+    "family_mode": true
+  },
+  {
+    "id": 45,
+    "name": "Константин",
+    "home_city": "Кемерово",
+    "budget": "средний",
+    "travel_style": "деловой",
+    "interests": ["угольная промышленность", "бизнес", "переговоры"],
+    "family_mode": false
+  },
+  {
+    "id": 46,
+    "name": "Вера",
+    "home_city": "Рязань",
+    "budget": "низкий",
+    "travel_style": "отдых",
+    "interests": ["эко", "ферма", "семейный", "река"],
+    "family_mode": true
+  },
+  {
+    "id": 47,
+    "name": "Daniil",
+    "home_city": "Мурманск",
+    "budget": "средний",
+    "travel_style": "отдых",
+    "interests": ["северное сияние", "арктика", "рыбалка", "фотография"],
+    "family_mode": false
+  },
+  {
+    "id": 48,
+    "name": "Жанна",
+    "home_city": "Астрахань",
+    "budget": "средний",
+    "travel_style": "отдых",
+    "interests": ["рыбалка", "река", "арбузы", "казачья культура"],
+    "family_mode": true
+  },
+  {
+    "id": 49,
+    "name": "Leo",
+    "home_city": "Санкт-Петербург",
+    "budget": "высокий",
+    "travel_style": "деловой",
+    "interests": ["бизнес", "искусство", "рестораны", "архитектура"],
+    "family_mode": false
+  },
+  {
+    "id": 50,
+    "name": "Оксана",
+    "home_city": "Сочи",
+    "budget": "низкий",
+    "travel_style": "отдых",
+    "interests": ["пляж", "местная кухня", "экскурсии", "горы"],
+    "family_mode": true
+  }
+]
